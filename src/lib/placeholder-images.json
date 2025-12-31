@@ -1,0 +1,94 @@
+{
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "A classic film camera.",
+      "imageUrl": "https://images.unsplash.com/photo-1497008323932-4f726e0f13f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmaWxtJTIwY2FtZXJhfGVufDB8fHx8MTc2NzEwMDc0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "film camera"
+    },
+    {
+      "id": "2",
+      "description": "An empty cinema hall with red seats.",
+      "imageUrl": "https://images.unsplash.com/photo-1730278599600-69a9d3bb96b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaW5lbWElMjBzZWF0c3xlbnwwfHx8fDE3NjcxNjIwNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cinema seats"
+    },
+    {
+      "id": "3",
+      "description": "A neon sign for a cinema.",
+      "imageUrl": "https://images.unsplash.com/photo-1604706924699-108850a7df9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxuZW9uJTIwc2lnbnxlbnwwfHx8fDE3NjcwOTU2ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neon sign"
+    },
+    {
+      "id": "4",
+      "description": "A reel of film on a table.",
+      "imageUrl": "https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmaWxtJTIwcmVlbHxlbnwwfHx8fDE3NjcxNjIwNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "film reel"
+    },
+    {
+      "id": "5",
+      "description": "A person watching a movie on a large screen.",
+      "imageUrl": "https://images.unsplash.com/photo-1609293519338-9e7a88404068?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb3ZpZSUyMHNjcmVlbnxlbnwwfHx8fDE3NjcwOTUwNTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "movie screen"
+    },
+    {
+      "id": "6",
+      "description": "A clapperboard in front of a blurred background.",
+      "imageUrl": "https://images.unsplash.com/photo-1515634928627-2a4e0dae3ddf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjbGFwcGVyYm9hcmR8ZW58MHx8fHwxNzY3MTYyMDYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "clapperboard"
+    },
+    {
+      "id": "7",
+      "description": "A collection of old movie tickets.",
+      "imageUrl": "https://images.unsplash.com/photo-1707061803305-58383ee49415?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb3ZpZSUyMHRpY2tldHN8ZW58MHx8fHwxNzY3MDgxNzIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "movie tickets"
+    },
+    {
+      "id": "8",
+      "description": "A director's chair with a megaphone.",
+      "imageUrl": "https://images.unsplash.com/photo-1677022689922-155f53a1f3f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkaXJlY3RvciUyMGNoYWlyfGVufDB8fHx8MTc2NzE2MjA2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "director chair"
+    },
+    {
+      "id": "9",
+      "description": "Popcorn and 3D glasses.",
+      "imageUrl": "https://images.unsplash.com/photo-1582069629700-a9cdaf5c7775?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwb3Bjb3JuJTIwZ2xhc3Nlc3xlbnwwfHx8fDE3NjcxNjIwNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "popcorn glasses"
+    },
+    {
+      "id": "10",
+      "description": "A silhouette of people in a movie theater.",
+      "imageUrl": "https://images.unsplash.com/photo-1535016120720-40c646be5580?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb3ZpZSUyMHRoZWF0ZXJ8ZW58MHx8fHwxNzY3MDU5MTkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "movie theater"
+    },
+    {
+      "id": "11",
+      "description": "A vintage movie projector.",
+      "imageUrl": "https://images.unsplash.com/photo-1694903631966-f0e5d06cd703?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb3ZpZSUyMHByb2plY3RvcnxlbnwwfHx8fDE3NjcxNjIwNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "movie projector"
+    },
+    {
+      "id": "12",
+      "description": "An abstract image of city lights, evoking a noir film.",
+      "imageUrl": "https://images.unsplash.com/photo-1432847712612-926caafaa802?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaXR5JTIwbGlnaHRzfGVufDB8fHx8MTc2NzA4MTMzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city lights"
+    },
+    {
+      "id": "13",
+      "description": "A futuristic cityscape, evoking sci-fi.",
+      "imageUrl": "https://images.unsplash.com/photo-1535391879778-3bae11d29a24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmdXR1cmlzdGljJTIwY2l0eXxlbnwwfHx8fDE3NjcxMjk4NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic city"
+    },
+    {
+      "id": "14",
+      "description": "A dramatic landscape, evoking an epic adventure.",
+      "imageUrl": "https://images.unsplash.com/photo-1664728027232-8d8c5034c7dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkcmFtYXRpYyUyMGxhbmRzY2FwZXxlbnwwfHx8fDE3NjcxMjkzNjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dramatic landscape"
+    },
+    {
+      "id": "15",
+      "description": "A cozy room, evoking a romantic comedy.",
+      "imageUrl": "https://images.unsplash.com/photo-1640276751820-7a295bee77aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb3p5JTIwcm9vbXxlbnwwfHx8fDE3NjcxNjIwNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cozy room"
+    }
+  ]
+}
